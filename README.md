@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá, eu sou o Ruan
 
-<!--
-**ruankarlos1/ruankarlos1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Computação no IFCE, em Fortaleza. Desenvolvo aplicações web com Python (FastAPI) e React.
+## Projeto em destaque
 
-Here are some ideas to get you started:
+**[Controle de Estoque](https://github.com/ruankarlos1/Controle-de-estoque)**: sistema web para controlar compras, vendas, pendências e lucro de um pequeno negócio. Backend em FastAPI (JWT, SQLAlchemy) e frontend em React.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+Python · FastAPI · SQLAlchemy · JavaScript · React · Vite · pytest · Git
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/ruankarlos1)
